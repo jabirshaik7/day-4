@@ -1,0 +1,10 @@
+<html>
+    <body>
+        <a href="{% url 'student_create' %}">Create Student</a>
+        <a href="{% url 'student_update' %}">Update student</a>
+        <h1>All students: </h1>
+        {% for s in students %}
+        <h3>{{ s.id }} . Name: {{s.name}} | Age: {{s.age}} | Rollno: {{s.rollno}} </h3>
+        {% endfor%}
+    </body>
+</html>
